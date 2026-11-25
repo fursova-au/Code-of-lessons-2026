@@ -1,4 +1,6 @@
-﻿#include <iostream>
+﻿/*
+
+#include <iostream>
 #include <iomanip>
 
 void print(int arr[][10], int n, int m)
@@ -37,7 +39,7 @@ void read(int* start, int* end)
 }
 
 //print с использованием арифметики указателей
-void print(int (*start)[10], int (*end) [10], int m)
+void print(int (*start)[10], int (*end)[10], int m)
 {
 	for (int (*str)[10] = start; str != end; ++str)
 	{
@@ -65,7 +67,7 @@ int main()
 	std::cout << "Enter matrix:" << std::endl;
 
 	//сработает верно только при количестве элементов, совпадающем с размерностью матрицы:
-	read(reinterpret_cast<int*>(matrix), reinterpret_cast<int*> (matrix) + n * m);
+	read(reinterpret_cast<int*>(matrix), reinterpret_cast<int*> (matrix) + 10 * 10);
 
 	std::cout << "MATRIX:" << std::endl;
 	print(matrix, n, m);
@@ -77,3 +79,5 @@ int main()
 
 	return 0;
 }
+
+*/
