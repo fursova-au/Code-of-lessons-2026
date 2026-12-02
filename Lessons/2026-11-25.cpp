@@ -1,4 +1,6 @@
-﻿#include <iostream>
+﻿/*
+
+#include <iostream>
 #include <iomanip>
 
 //рассматриваем реализацию задания #6.2
@@ -119,3 +121,5 @@ int main()
 
 	return 0;
 }
+
+*/
